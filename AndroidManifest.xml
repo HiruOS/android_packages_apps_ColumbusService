@@ -4,7 +4,7 @@
   SPDX-FileCopyrightText: TheParasiteProject
   SPDX-License-Identifier: Apache-2.0
 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
     package="org.protonaosp.columbus"
     android:sharedUserId="android.uid.system">
 
@@ -20,7 +20,7 @@
 
     <application
         android:name=".ColumbusApplication"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/app_name"
         android:allowBackup="false"
         android:supportsRtl="true"
@@ -29,7 +29,7 @@
         android:hardwareAccelerated="true"
         android:defaultToDeviceProtectedStorage="true"
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-        android:directBootAware="true">
+        android:directBootAware="true" tools:replace="android:icon">
 
         <!-- Core (singleton) -->
 
